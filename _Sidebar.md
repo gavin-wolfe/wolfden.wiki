@@ -4,6 +4,7 @@
 
 - [Set up, in order](Using-Wolfden#getting-started)
 - [Try the Dracula sample](https://github.com/gavin-wolfe/wolfden/tree/main/samples/dracula)
+- [See a series in progress: the Starfall sample](https://github.com/gavin-wolfe/wolfden/tree/main/samples/starfall)
 
 **Writing in your editor**
 
