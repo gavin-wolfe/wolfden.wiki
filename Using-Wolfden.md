@@ -284,7 +284,7 @@ chapter's item:
 
 ```yaml
 chapters:
-  - { key: "1", number: 1, fields: { pov: "[[mara-voss]]", setting: "[[kessan-reach]]" } }
+  - { key: "1", number: 1, fields: { pov: "[[ilse-tarrow]]", setting: "[[kessan-reach]]" } }
 ```
 
 **Set it once, change it where it differs.** A value that holds for
@@ -312,7 +312,7 @@ then its book, then its series, then the universe. The rules are in
   book has a default (an omniscient prologue, say, or a found document).
   When something above sets the field, the form shows what saving will
   do before you save, with the other choice beside it:
-  <code>pov&#58; &#126;&#126;&#91;&#91;mara&#45;voss&#93;&#93;&#126;&#126; → none in this chapter · use book default &#40;&#91;&#91;voss&#93;&#93;&#41; instead</code>. Click it, and saving takes `pov` out of the
+  <code>pov&#58; &#126;&#126;&#91;&#91;ilse&#45;tarrow&#93;&#93;&#126;&#126; → none in this chapter · use book default &#40;&#91;&#91;tarrow&#93;&#93;&#41; instead</code>. Click it, and saving takes `pov` out of the
   chapter, so it inherits; click again to go back to none. To have a
   chapter inherit the default again without editing it, use **Use the
   default**, which says first what the chapter will have.
