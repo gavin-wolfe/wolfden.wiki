@@ -30,6 +30,9 @@
 
 - [Types and packs](Types-and-Packs)
 - [The core pack](Types-and-Packs#9-the-core-pack)
+- [What a note is, and where it sits](Using-Wolfden#what-a-note-is-and-where-it-sits)
+- [Choosing a type: space opera](Using-Wolfden#choosing-a-type-space-opera)
+- [Choosing a type: epic fantasy](Using-Wolfden#choosing-a-type-epic-fantasy)
 
 **FAQ / Gotchas**
 
