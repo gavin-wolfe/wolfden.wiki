@@ -755,7 +755,9 @@ the pages don't have a form for it yet. The rules are in
   and the opening (the text before the first section) has **Edit
   opening**. Edit opens the text as Markdown, as it's written in the
   file. Type <code>&#91;&#91;</code> and a few letters of a note's name or alias to pick a
-  note to link to. The link is the text you matched, so it reads well:
+  note to link to, with either kind of apostrophe: links don't mind whether
+  it's straight or curly, so <code>&#91;&#91;Mina’s Journal&#93;&#93;</code> reaches "Mina's Journal".
+  The link is the text you matched, so it reads well:
   <code>&#91;&#91;Mina Harker&#93;&#93;</code>, or <code>&#91;&#91;Madam Mina&#93;&#93;</code> if you typed her alias. When
   that text could mean another note too, it uses her name instead, or
   failing that her file name (<code>&#91;&#91;mina&#45;harker&#93;&#93;</code>). A note that no link
@@ -766,7 +768,9 @@ the pages don't have a form for it yet. The rules are in
   does dropping or pasting one into the text
   ([Adding an image while you edit](#adding-an-image-while-you-edit)).
   **Add section** adds one at the end or before another. Renaming a
-  section changes the links to it in every note; removing one asks first.
+  section changes the links to it in every note, unless only its
+  apostrophes change (straight to curly, say), since links already match
+  either; removing one asks first.
 - **Edit file** opens the whole note, frontmatter and all, for anything
   the other controls don't do, such as a section's
   `<!-- wolfden: ... -->` comment.
