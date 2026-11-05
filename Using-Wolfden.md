@@ -1065,6 +1065,11 @@ You can keep using [Obsidian](https://obsidian.md) to write in your den.
      current file**, or to **In subfolder under current folder** (and name
      the subfolder, such as `images`). A picture you paste or drag in then
      lands next to its note.
+3. Before editing frontmatter, in **Settings → Editor**, set
+   **Properties in document** to **Source**. Edit the frontmatter as YAML
+   text; the Properties panel can't display Wolfden's nested `fields`.
+   See the [Properties-panel warning](#images-and-other-editors) for the
+   risks with nested values and story positions.
 
 When a path doesn't lead to the file, Obsidian looks for an image with
 that file name anywhere in the vault, so an image can show in Obsidian
@@ -1072,13 +1077,29 @@ and still be "not found" in Wolfden. Make sure the path points at the file
 itself.
 
 One thing to watch: Wolfden's links between notes use double brackets,
-<code>&#91;&#91;Mina Harker&#93;&#93;</code>, as Obsidian's do, but an Obsidian image embed,
-<code>&#33;&#91;&#91;castle&#45;map&#46;png&#93;&#93;</code>, isn't a Wolfden image in this version: Wolfden shows
+as Obsidian's do, but an Obsidian image embed, <code>&#33;&#91;&#91;castle&#45;map&#46;png&#93;&#93;</code>,
+isn't a Wolfden image in this version: Wolfden shows
 it as plain text ([format.md F-LINK-2](Format-Specification)). If you keep
 Obsidian's **Use &#91;&#91;Wikilinks]]** setting on, so your note links stay
 <code>&#91;&#91;&#46;&#46;&#46;&#93;&#93;</code>, Obsidian will write pasted images as <code>&#33;&#91;&#91;&#46;&#46;&#46;&#93;&#93;</code> too. Change
 those to the `![what it shows](path)` form, such as
 `![Map of the castle](images/castle-map.png)`, so they show in Wolfden.
+
+While editing a den in Obsidian:
+
+- In **Live Preview**, section comments such as
+  `<!-- wolfden: from=dracula:1 -->` are hidden from the rendered prose.
+  Use Source mode when you need to edit those markers.
+- Links to a note's file name without `.md`, such as <code>&#91;&#91;mina&#45;harker&#93;&#93;</code>,
+  work in both apps. Obsidian includes these links in its **Backlinks**
+  pane, so you can see which notes refer to the current one.
+- Links by name or alias, such as <code>&#91;&#91;Mina Harker&#93;&#93;</code> or <code>&#91;&#91;Madam Mina&#93;&#93;</code>,
+  work in Wolfden but not in Obsidian, which matches file names. To make
+  one work in both, write <code>&#91;&#91;mina&#45;harker&#124;Madam Mina&#93;&#93;</code>.
+- Wolfden's `aliases` list is also Obsidian's
+  [aliases property](https://obsidian.md/help/aliases). To display an alias
+  while keeping the file name as the target, write
+  <code>&#91;&#91;mina&#45;harker&#124;Mina&#93;&#93;</code>.
 
 ### Using VS Code
 
